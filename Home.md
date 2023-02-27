@@ -1,4 +1,4 @@
-Welcome to the Revise-IT wiki!
+# Welcome to the Revise-IT wiki!
 
 Revise-IT is an in-development webapp to help with providing resources for IT Vendor Certifications and General Knowledge.
 
